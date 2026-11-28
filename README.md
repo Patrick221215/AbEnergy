@@ -1,4 +1,4 @@
-# AbEIP: Fokker-Planck-informed constraints on score-based diffusion for antibody design
+# AbEIP: Energy-tilted interface potentials for score-based antibody design
 
 ![AbEIP Logo](./figures/AbEIP.jpg)
 
